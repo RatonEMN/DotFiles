@@ -1,0 +1,52 @@
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "key": "ctrl+numpad_divide",
+        "command": "editor.action.commentLine",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "key": "ctrl+/",
+        "command": "-editor.action.commentLine",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+      "key": "ctrl+ñ",
+      "command": "workbench.action.terminal.toggle"
+  },
+  // 2. CMD: Si no estás en la terminal, abre/salta al CMD
+  {
+    "key": "ctrl+alt+p",
+    "command": "workbench.action.terminal.newWithProfile",
+    "args": {
+      "profileName": "Command Prompt"
+    },
+    "when": "!terminalFocus" 
+  },
+
+  // 3. BASH: Si no estás en la terminal, abre/salta al Git Bash
+  {
+    "key": "ctrl+alt+b",
+    "command": "workbench.action.terminal.newWithProfile",
+    "args": {
+      "profileName": "Git Bash"
+    },
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "alt+up",
+    "command": "workbench.action.terminal.focusNext",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "alt+down",
+    "command": "workbench.action.terminal.focusPrevious",
+    "when": "terminalFocus"
+  },
+  {
+  "key": "alt+oem_5",
+  "command": "type",
+  "args": { "text": "`" },
+  "when": "editorTextFocus"
+}
+]
